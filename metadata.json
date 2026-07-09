@@ -1,0 +1,6 @@
+{
+  "name": "Kixo Player TV",
+  "description": "Premium IPTV Player developed by Sakib Al Hasan Selim",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
